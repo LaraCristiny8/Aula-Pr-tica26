@@ -1,0 +1,18 @@
+[
+    {
+        "username": "admin",
+        "password": "$2y$10$WOIBkoe6yoh3mftLkzowvefqICmuEwhVH3NNMZ0Ea8tVtRb8bZB1i"
+    },
+    {
+        "nome": "Lara",
+        "senha": "123"
+    },
+    {
+        "nome": "Isa",
+        "senha": "345"
+    },
+    {
+        "username": "ph",
+        "password": "$2y$10$e2VTfyxTKnKo5RJukHMxOuv.m6zaQEYxcaGU.FR3yGjVaFl2eigdW"
+    }
+]
